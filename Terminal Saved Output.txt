@@ -1,0 +1,64 @@
+Last login: Tue Feb 10 15:03:54 on ttys000
+bunnymcg@Mac ~ % pwd
+/Users/bunnymcg
+bunnymcg@Mac ~ % ls
+Applications		hello_rust		Pictures
+Desktop			Library			Public
+Documents		Movies			test.txt
+Downloads		Music
+git			package-lock.json
+bunnymcg@Mac ~ % cd folder
+cd: no such file or directory: folder
+bunnymcg@Mac ~ % cd my-project
+ls
+
+cd: no such file or directory: my-project
+Applications		hello_rust		Pictures
+Desktop			Library			Public
+Documents		Movies			test.txt
+Downloads		Music
+git			package-lock.json
+bunnymcg@Mac ~ % code .
+
+zsh: command not found: code
+bunnymcg@Mac ~ % pwd
+/Users/bunnymcg
+bunnymcg@Mac ~ % mkdir terminal-project
+bunnymcg@Mac ~ % ls
+Applications		hello_rust		Pictures
+Desktop			Library			Public
+Documents		Movies			terminal-project
+Downloads		Music			test.txt
+git			package-lock.json
+bunnymcg@Mac ~ % cd terminal-project
+bunnymcg@Mac terminal-project % pwd
+/Users/bunnymcg/terminal-project
+bunnymcg@Mac terminal-project % touch index.html style.css script.js
+bunnymcg@Mac terminal-project % ls
+index.html	script.js	style.css
+bunnymcg@Mac terminal-project % nano index.html
+
+  UW PICO 5.09                    File: index.html                    Modified  
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Terminal App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Hello from Terminal </h1>
+  <button id="btn">Click me</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T To Spell  
